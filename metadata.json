@@ -1,0 +1,8 @@
+{
+  "name": " JAMS Connect",
+  "description": "JNNCE Academic Management System for Students, Lecturers, and Administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

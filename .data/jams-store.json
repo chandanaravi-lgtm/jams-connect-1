@@ -1,0 +1,791 @@
+{
+  "academicYear": "2026-27",
+  "departments": [
+    {
+      "id": "dept-cse",
+      "code": "CSE",
+      "name": "Computer Science & Engineering",
+      "active": true
+    },
+    {
+      "id": "dept-aiml",
+      "code": "AIML",
+      "name": "Artificial Intelligence & Machine Learning",
+      "active": true
+    },
+    {
+      "id": "dept-eee",
+      "code": "EEE",
+      "name": "Electrical & Electronics Engineering",
+      "active": true
+    },
+    {
+      "id": "dept-me",
+      "code": "ME",
+      "name": "Mechanical Engineering",
+      "active": true
+    },
+    {
+      "id": "dept-cv",
+      "code": "CV",
+      "name": "Civil Engineering",
+      "active": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "sec-a",
+      "code": "A",
+      "active": true
+    },
+    {
+      "id": "sec-b",
+      "code": "B",
+      "active": true
+    },
+    {
+      "id": "sec-c",
+      "code": "C",
+      "active": true
+    },
+    {
+      "id": "sec-d",
+      "code": "D",
+      "active": true
+    }
+  ],
+  "subjects": [
+    {
+      "id": "sub-dsa",
+      "code": "BCS304",
+      "title": "Data Structures & Algorithms",
+      "departmentId": "dept-cse",
+      "departmentCode": "CSE",
+      "semester": 3,
+      "active": true
+    },
+    {
+      "id": "sub-dbms",
+      "code": "BCS403",
+      "title": "Database Management Systems",
+      "departmentId": "dept-cse",
+      "departmentCode": "CSE",
+      "semester": 4,
+      "active": true
+    },
+    {
+      "id": "sub-os",
+      "code": "BCS502",
+      "title": "Operating Systems",
+      "departmentId": "dept-cse",
+      "departmentCode": "CSE",
+      "semester": 5,
+      "active": true
+    },
+    {
+      "id": "sub-cn",
+      "code": "BCS503",
+      "title": "Computer Networks",
+      "departmentId": "dept-cse",
+      "departmentCode": "CSE",
+      "semester": 5,
+      "active": true
+    },
+    {
+      "id": "sub-ml",
+      "code": "BAI601",
+      "title": "Machine Learning",
+      "departmentId": "dept-aiml",
+      "departmentCode": "AIML",
+      "semester": 6,
+      "active": true
+    },
+    {
+      "id": "sub-ps",
+      "code": "BEE501",
+      "title": "Power Systems Analysis",
+      "departmentId": "dept-eee",
+      "departmentCode": "EEE",
+      "semester": 5,
+      "active": true
+    },
+    {
+      "id": "sub-td",
+      "code": "BME401",
+      "title": "Applied Thermodynamics",
+      "departmentId": "dept-me",
+      "departmentCode": "ME",
+      "semester": 4,
+      "active": true
+    },
+    {
+      "id": "sub-sa",
+      "code": "BCV502",
+      "title": "Structural Analysis",
+      "departmentId": "dept-cv",
+      "departmentCode": "CV",
+      "semester": 5,
+      "active": true
+    }
+  ],
+  "users": [
+    {
+      "id": "usr-stu-1",
+      "role": "student",
+      "loginId": "4jn22cs001",
+      "fullName": "Aarav Sharma",
+      "email": "aarav.sharma@jnnce.ac.in",
+      "mobile": "9845012345",
+      "passwordHash": "scrypt:7e875a8f6db049c0c2b56eedc0c83cd3:ff7781d2746bb47cf3fe94631277bd41f7460692652eebd10f6baaa65612d717e127079f07a4d434dada7e91a79320deb2d5a2a9eee0339ac328a2c04643c125",
+      "status": "active",
+      "mustChangePassword": false,
+      "tempPasswordExpiresAt": null,
+      "tempPasswordUsedAt": null,
+      "rejectionReason": null,
+      "uiPrefs": {
+        "theme": "light",
+        "textSize": "normal"
+      },
+      "createdAt": "2026-11-14T15:27:18.526Z",
+      "updatedAt": "2026-12-03T15:27:18.526Z"
+    },
+    {
+      "id": "usr-stu-2",
+      "role": "student",
+      "loginId": "4jn22cs014",
+      "fullName": "Diya Nair",
+      "email": "diya.nair@jnnce.ac.in",
+      "mobile": "9845067890",
+      "passwordHash": "scrypt:7e875a8f6db049c0c2b56eedc0c83cd3:ff7781d2746bb47cf3fe94631277bd41f7460692652eebd10f6baaa65612d717e127079f07a4d434dada7e91a79320deb2d5a2a9eee0339ac328a2c04643c125",
+      "status": "active",
+      "mustChangePassword": false,
+      "tempPasswordExpiresAt": null,
+      "tempPasswordUsedAt": null,
+      "rejectionReason": null,
+      "uiPrefs": {
+        "theme": "light",
+        "textSize": "normal"
+      },
+      "createdAt": "2026-11-16T15:27:18.526Z",
+      "updatedAt": "2026-12-02T15:27:18.526Z"
+    },
+    {
+      "id": "usr-lec-1",
+      "role": "lecturer",
+      "loginId": "fac-cse-01",
+      "fullName": "Dr. Kavitha Rao",
+      "email": "kavitha.rao@jnnce.ac.in",
+      "mobile": "9900112233",
+      "passwordHash": "scrypt:0f7fc63ccf17c9eb6512beaa02c819f5:affa7ea778aeaab406839af20069a223dd83c1df1e26e6adecb3a9ae569b860fd4e6b90dc5c03ad5003f5cc796591a783aad6bc9aed11ce8dabff4b62b029525",
+      "status": "active",
+      "mustChangePassword": false,
+      "tempPasswordExpiresAt": null,
+      "tempPasswordUsedAt": null,
+      "rejectionReason": null,
+      "uiPrefs": {
+        "theme": "light",
+        "textSize": "normal"
+      },
+      "createdAt": "2026-11-04T15:27:18.526Z",
+      "updatedAt": "2026-12-02T15:27:18.526Z"
+    },
+    {
+      "id": "usr-lec-2",
+      "role": "lecturer",
+      "loginId": "fac-cse-02",
+      "fullName": "Prof. Rohan Kulkarni",
+      "email": "rohan.kulkarni@jnnce.ac.in",
+      "mobile": "9900445566",
+      "passwordHash": "scrypt:0f7fc63ccf17c9eb6512beaa02c819f5:affa7ea778aeaab406839af20069a223dd83c1df1e26e6adecb3a9ae569b860fd4e6b90dc5c03ad5003f5cc796591a783aad6bc9aed11ce8dabff4b62b029525",
+      "status": "pending",
+      "mustChangePassword": false,
+      "tempPasswordExpiresAt": null,
+      "tempPasswordUsedAt": null,
+      "rejectionReason": null,
+      "uiPrefs": {
+        "theme": "light",
+        "textSize": "normal"
+      },
+      "createdAt": "2026-12-03T15:27:18.526Z",
+      "updatedAt": "2026-12-03T15:27:18.526Z"
+    },
+    {
+      "id": "usr-admin-env",
+      "role": "admin",
+      "loginId": "chandana",
+      "fullName": "JAMS Connect Administrator",
+      "email": "admin@jnnce.ac.in",
+      "mobile": "",
+      "passwordHash": "scrypt:59aa8317498d3928717413a6b41fdf70:3a6b8d7741d38175098cd7d7ee3656534d3dd78b8d8e795e6830eb90e321a5cb2b4138609c3983cfe0713a93ae4637ef757320be0423a3075bc14c9f31044f5d",
+      "status": "active",
+      "mustChangePassword": true,
+      "tempPasswordExpiresAt": null,
+      "tempPasswordUsedAt": null,
+      "rejectionReason": null,
+      "uiPrefs": {
+        "theme": "light",
+        "textSize": "normal"
+      },
+      "createdAt": "2026-12-04T15:28:15.021Z",
+      "updatedAt": "2026-12-04T15:28:15.022Z"
+    }
+  ],
+  "enrollments": [
+    {
+      "id": "enr-1",
+      "studentId": "usr-stu-1",
+      "departmentId": "dept-cse",
+      "studyYear": 3,
+      "semester": 5,
+      "sectionId": "sec-a",
+      "academicYear": "2026-27",
+      "active": true,
+      "reason": "Regular semester enrollment",
+      "createdAt": "2026-11-14T15:27:18.526Z"
+    },
+    {
+      "id": "enr-2",
+      "studentId": "usr-stu-2",
+      "departmentId": "dept-cse",
+      "studyYear": 3,
+      "semester": 5,
+      "sectionId": "sec-a",
+      "academicYear": "2026-27",
+      "active": true,
+      "reason": "Regular semester enrollment",
+      "createdAt": "2026-11-16T15:27:18.526Z"
+    }
+  ],
+  "lecturerProfiles": [
+    {
+      "userId": "usr-lec-1",
+      "departmentId": "dept-cse",
+      "designation": "Associate Professor"
+    },
+    {
+      "userId": "usr-lec-2",
+      "departmentId": "dept-cse",
+      "designation": "Assistant Professor"
+    }
+  ],
+  "classOfferings": [
+    {
+      "id": "cls-os-5a",
+      "subjectId": "sub-os",
+      "departmentId": "dept-cse",
+      "semester": 5,
+      "sectionId": "sec-a",
+      "lecturerId": "usr-lec-1",
+      "academicYear": "2026-27"
+    },
+    {
+      "id": "cls-cn-5all",
+      "subjectId": "sub-cn",
+      "departmentId": "dept-cse",
+      "semester": 5,
+      "sectionId": null,
+      "lecturerId": "usr-lec-1",
+      "academicYear": "2026-27"
+    },
+    {
+      "id": "cls-dsa-3a",
+      "subjectId": "sub-dsa",
+      "departmentId": "dept-cse",
+      "semester": 3,
+      "sectionId": "sec-a",
+      "lecturerId": "usr-lec-1",
+      "academicYear": "2026-27"
+    }
+  ],
+  "files": [
+    {
+      "id": "file-os-notes",
+      "originalName": "BCS502_Unit1_Process_Management.txt",
+      "mimeType": "text/plain",
+      "sizeBytes": 702,
+      "diskName": "seed-os-unit1-notes.txt",
+      "uploadedBy": "usr-lec-1",
+      "createdAt": "2026-11-24T15:27:18.526Z"
+    },
+    {
+      "id": "file-os-qp",
+      "originalName": "BCS502_2024_Question_Paper.txt",
+      "mimeType": "text/plain",
+      "sizeBytes": 515,
+      "diskName": "seed-os-2024-qp.txt",
+      "uploadedBy": "usr-lec-1",
+      "createdAt": "2026-11-26T15:27:18.526Z"
+    },
+    {
+      "id": "file-stu-sub-2",
+      "originalName": "4JN22CS001_VM_Simulation.txt",
+      "mimeType": "text/plain",
+      "sizeBytes": 254,
+      "diskName": "seed-student-vm-submission.txt",
+      "uploadedBy": "usr-stu-1",
+      "createdAt": "2026-11-30T15:27:18.526Z"
+    },
+    {
+      "id": "file-fb-2",
+      "originalName": "VM_Simulation_Review_Feedback.txt",
+      "mimeType": "text/plain",
+      "sizeBytes": 200,
+      "diskName": "seed-feedback-vm-review.txt",
+      "uploadedBy": "usr-lec-1",
+      "createdAt": "2026-12-02T15:27:18.526Z"
+    }
+  ],
+  "resources": [
+    {
+      "id": "res-1",
+      "kind": "notes",
+      "title": "Unit 1: Process Management & CPU Scheduling",
+      "description": "Complete lecture notes covering PCB, scheduling queues, and Banker's algorithm.",
+      "subjectId": "sub-os",
+      "departmentId": "dept-cse",
+      "semester": 5,
+      "sectionId": "sec-a",
+      "academicYear": "2026-27",
+      "unit": "Unit 1",
+      "videoUrl": null,
+      "fileId": "file-os-notes",
+      "authorId": "usr-lec-1",
+      "createdAt": "2026-11-24T15:27:18.526Z"
+    },
+    {
+      "id": "res-2",
+      "kind": "question_paper",
+      "title": "Operating Systems 2024 End-Sem Question Paper",
+      "description": "Previous year university question paper with Part A & Part B scheduling problems.",
+      "subjectId": "sub-os",
+      "departmentId": "dept-cse",
+      "semester": 5,
+      "sectionId": null,
+      "academicYear": "2024-25",
+      "unit": "Full Syllabus",
+      "videoUrl": null,
+      "fileId": "file-os-qp",
+      "authorId": "usr-lec-1",
+      "createdAt": "2026-11-26T15:27:18.526Z"
+    },
+    {
+      "id": "res-3",
+      "kind": "video",
+      "title": "Deadlock Avoidance & Banker's Algorithm Walkthrough",
+      "description": "Step-by-step worked numerical example on safe sequence verification.",
+      "subjectId": "sub-os",
+      "departmentId": "dept-cse",
+      "semester": 5,
+      "sectionId": null,
+      "academicYear": "2026-27",
+      "unit": "Unit 2",
+      "videoUrl": "https://www.youtube-nocookie.com/embed/7g6kR2z8l7w",
+      "fileId": null,
+      "authorId": "usr-lec-1",
+      "createdAt": "2026-11-28T15:27:18.526Z"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "asg-1",
+      "title": "CPU Scheduling & Deadlock Analysis Report",
+      "instructions": "Compare FCFS, SJF, and Round Robin (q=4ms) on the 5-process trace and submit your report.",
+      "subjectId": "sub-os",
+      "departmentId": "dept-cse",
+      "semester": 5,
+      "sectionId": "sec-a",
+      "ownerId": "usr-lec-1",
+      "dueAt": "2026-12-08T15:27:18.526Z",
+      "maxMarks": 20,
+      "allowResubmit": true,
+      "allowLate": true,
+      "attachmentFileId": "file-os-notes",
+      "createdAt": "2026-11-29T15:27:18.526Z"
+    },
+    {
+      "id": "asg-2",
+      "title": "Virtual Memory Page Replacement Simulation",
+      "instructions": "Submit FIFO vs LRU page fault rate comparison table with trace summary.",
+      "subjectId": "sub-os",
+      "departmentId": "dept-cse",
+      "semester": 5,
+      "sectionId": "sec-a",
+      "ownerId": "usr-lec-1",
+      "dueAt": "2026-12-01T15:27:18.526Z",
+      "maxMarks": 20,
+      "allowResubmit": false,
+      "allowLate": false,
+      "attachmentFileId": null,
+      "createdAt": "2026-11-22T15:27:18.526Z"
+    },
+    {
+      "id": "asg-3",
+      "title": "TCP Congestion Control Lab Write-up",
+      "instructions": "Document AIMD cwnd transitions across Slow Start and Fast Recovery phases.",
+      "subjectId": "sub-cn",
+      "departmentId": "dept-cse",
+      "semester": 5,
+      "sectionId": null,
+      "ownerId": "usr-lec-1",
+      "dueAt": "2026-12-11T15:27:18.526Z",
+      "maxMarks": 15,
+      "allowResubmit": true,
+      "allowLate": true,
+      "attachmentFileId": null,
+      "createdAt": "2026-12-02T15:27:18.526Z"
+    }
+  ],
+  "submissions": [
+    {
+      "id": "subm-1",
+      "assignmentId": "asg-2",
+      "studentId": "usr-stu-1",
+      "note": "Completed FIFO, LRU, and Optimal simulations across 1,000 frame references.",
+      "fileId": "file-stu-sub-2",
+      "submittedAt": "2026-11-30T15:27:18.526Z",
+      "isLate": false,
+      "isCurrent": true
+    }
+  ],
+  "evaluations": [
+    {
+      "id": "eval-1",
+      "submissionId": "subm-1",
+      "marks": 18,
+      "reward": "Top Submission",
+      "remarks": "Clean simulation traces and accurate comparison table.",
+      "feedbackFileId": "file-fb-2",
+      "evaluatedBy": "usr-lec-1",
+      "evaluatedAt": "2026-12-02T15:27:18.526Z",
+      "releasedAt": "2026-12-02T15:27:18.526Z"
+    }
+  ],
+  "tests": [
+    {
+      "id": "test-1",
+      "title": "OS Mid-Term Quiz 1",
+      "description": "Covers Process Scheduling, Synchronization, and Deadlocks.",
+      "subjectId": "sub-os",
+      "departmentId": "dept-cse",
+      "semester": 5,
+      "sectionId": "sec-a",
+      "ownerId": "usr-lec-1",
+      "durationMinutes": 15,
+      "startsAt": "2026-12-02T15:27:18.526Z",
+      "endsAt": "2026-12-18T15:27:18.526Z",
+      "createdAt": "2026-12-01T15:27:18.526Z",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Which scheduling algorithm minimizes average waiting time for a known set of burst times?",
+          "options": [
+            "First-Come, First-Served",
+            "Shortest Job First",
+            "Round Robin",
+            "Priority Queue"
+          ],
+          "correctIndex": 1,
+          "marks": 2
+        },
+        {
+          "id": "q2",
+          "prompt": "Which condition is NOT required for a deadlock to occur?",
+          "options": [
+            "Mutual Exclusion",
+            "Hold and Wait",
+            "Preemption",
+            "Circular Wait"
+          ],
+          "correctIndex": 2,
+          "marks": 2
+        },
+        {
+          "id": "q3",
+          "prompt": "What does Belady's Anomaly demonstrate?",
+          "options": [
+            "LRU always increases page faults with more frames",
+            "FIFO can produce more page faults when allocated more frames",
+            "Thrashing occurs only in segmented memory",
+            "TLB hit rate drops linearly with RAM size"
+          ],
+          "correctIndex": 1,
+          "marks": 3
+        },
+        {
+          "id": "q4",
+          "prompt": "In UNIX-like systems, which system call creates a new child process?",
+          "options": [
+            "exec()",
+            "wait()",
+            "fork()",
+            "signal()"
+          ],
+          "correctIndex": 2,
+          "marks": 3
+        }
+      ]
+    },
+    {
+      "id": "test-2",
+      "title": "CN Protocol Fundamentals",
+      "description": "Quick checkpoint on OSI layers, IPv4 subnetting, and TCP handshake.",
+      "subjectId": "sub-cn",
+      "departmentId": "dept-cse",
+      "semester": 5,
+      "sectionId": null,
+      "ownerId": "usr-lec-1",
+      "durationMinutes": 10,
+      "startsAt": "2026-12-03T15:27:18.526Z",
+      "endsAt": "2026-12-14T15:27:18.526Z",
+      "createdAt": "2026-12-02T15:27:18.526Z",
+      "questions": [
+        {
+          "id": "cnq1",
+          "prompt": "Which transport protocol provides connection-oriented reliable byte streams?",
+          "options": [
+            "UDP",
+            "TCP",
+            "ICMP",
+            "ARP"
+          ],
+          "correctIndex": 1,
+          "marks": 2
+        },
+        {
+          "id": "cnq2",
+          "prompt": "How many usable host addresses exist in a /26 IPv4 subnet?",
+          "options": [
+            "30",
+            "62",
+            "64",
+            "126"
+          ],
+          "correctIndex": 1,
+          "marks": 3
+        }
+      ]
+    }
+  ],
+  "testAttempts": [],
+  "announcements": [
+    {
+      "id": "ann-1",
+      "title": "Internal Assessment Schedule — Odd Semester 2026-27",
+      "body": "First Internal Assessment tests begin next Monday at 9:30 AM across all engineering departments. Students must carry their JNNCE ID cards.",
+      "scope": "college",
+      "departmentId": null,
+      "departmentCode": null,
+      "semester": null,
+      "sectionId": null,
+      "sectionCode": null,
+      "subjectId": null,
+      "subjectCode": null,
+      "authorId": "usr-lec-1",
+      "authorName": "JNNCE Academic Office",
+      "authorRole": "admin",
+      "pinned": true,
+      "createdAt": "2026-12-01T15:27:18.526Z"
+    },
+    {
+      "id": "ann-2",
+      "title": "BCS502 Lab Submission & Viva Guidelines",
+      "body": "Upload your CPU Scheduling report before Friday 5:00 PM. Include Gantt charts and waiting time calculations.",
+      "scope": "class",
+      "departmentId": "dept-cse",
+      "departmentCode": "CSE",
+      "semester": 5,
+      "sectionId": "sec-a",
+      "sectionCode": "A",
+      "subjectId": "sub-os",
+      "subjectCode": "BCS502",
+      "authorId": "usr-lec-1",
+      "authorName": "Dr. Kavitha Rao",
+      "authorRole": "lecturer",
+      "pinned": false,
+      "createdAt": "2026-12-03T15:27:18.526Z"
+    }
+  ],
+  "doubts": [
+    {
+      "id": "dbt-1",
+      "studentId": "usr-stu-1",
+      "subjectId": "sub-os",
+      "unit": "Unit 2 — Deadlocks",
+      "title": "Difference between deadlock prevention and deadlock avoidance",
+      "question": "In Banker's algorithm, do we need to know maximum resource claims in advance?",
+      "resolved": true,
+      "createdAt": "2026-11-30T15:27:18.526Z",
+      "updatedAt": "2026-12-01T15:27:18.526Z",
+      "replies": [
+        {
+          "id": "rep-1",
+          "authorName": "Dr. Kavitha Rao",
+          "authorRole": "lecturer",
+          "body": "Yes. Deadlock avoidance (Banker's algorithm) requires each process to declare its maximum claim upfront so the OS can test whether granting a request leaves a safe state.",
+          "createdAt": "2026-12-01T15:27:18.526Z"
+        }
+      ]
+    },
+    {
+      "id": "dbt-2",
+      "studentId": "usr-stu-1",
+      "subjectId": "sub-cn",
+      "unit": "Unit 3 — Transport Layer",
+      "title": "TCP Fast Retransmit trigger",
+      "question": "Why does TCP trigger Fast Retransmit after 3 duplicate ACKs instead of 1?",
+      "resolved": false,
+      "createdAt": "2026-12-03T15:27:18.526Z",
+      "updatedAt": "2026-12-03T15:27:18.526Z",
+      "replies": []
+    }
+  ],
+  "calendarEvents": [
+    {
+      "id": "cal-1",
+      "title": "First Internal Assessment (IA-1) Begins",
+      "category": "exam",
+      "startsAt": "2026-12-09T15:27:18.526Z",
+      "endsAt": "2026-12-11T15:27:18.526Z",
+      "location": "Academic Block A & B",
+      "description": "Morning session 9:30 AM – 11:00 AM.",
+      "departmentId": null,
+      "departmentCode": null,
+      "semester": null
+    },
+    {
+      "id": "cal-2",
+      "title": "CSE Technical Seminar: Distributed Systems",
+      "category": "seminar",
+      "startsAt": "2026-12-06T15:27:18.526Z",
+      "endsAt": "2026-12-06T17:27:18.526Z",
+      "location": "JNNCE Auditorium",
+      "description": "Guest lecture for 5th semester CSE & AIML students.",
+      "departmentId": "dept-cse",
+      "departmentCode": "CSE",
+      "semester": 5
+    }
+  ],
+  "passwordResets": [
+    {
+      "id": "pr-1",
+      "role": "student",
+      "loginId": "4jn22cs014",
+      "fullName": "Diya Nair",
+      "reason": "Forgot password after changing phone.",
+      "status": "pending",
+      "requestedAt": "2026-12-04T09:27:18.526Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1",
+      "userId": "usr-stu-1",
+      "title": "Evaluation Released: Virtual Memory Page Replacement Simulation",
+      "body": "Marks: 18/20 · Top Submission. Open Feedback to review remarks.",
+      "href": "/student/assignments",
+      "read": false,
+      "createdAt": "2026-12-02T15:27:18.526Z"
+    },
+    {
+      "id": "notif-2",
+      "userId": "usr-stu-1",
+      "title": "New Quiz Open: OS Mid-Term Quiz 1",
+      "body": "15 minute timed quiz is now open for CSE Semester 5 Section A.",
+      "href": "/student/tests",
+      "read": false,
+      "createdAt": "2026-12-03T15:27:18.526Z"
+    }
+  ],
+  "bookmarks": [
+    {
+      "userId": "usr-stu-1",
+      "resourceId": "res-1"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "aud-1",
+      "actorRole": "system",
+      "actorLoginId": "system",
+      "action": "seed.initialized",
+      "entityType": "platform",
+      "entityId": "2026-27",
+      "summary": "Initialized JNNCE reference departments, sections, and sample academic data.",
+      "createdAt": "2026-11-14T15:27:18.526Z"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "ses-4bcccb20",
+      "userId": "usr-stu-1",
+      "tokenHash": "ed535af2a36af2f5cb46ad169eb1b1563e6c9ac0c9cb7fc2c2cb9536b35db90f",
+      "createdAt": "2026-12-04T16:17:40.234Z",
+      "expiresAt": "2026-12-11T16:17:40.234Z",
+      "revokedAt": null
+    },
+    {
+      "id": "ses-be60d60d",
+      "userId": "usr-stu-1",
+      "tokenHash": "74c0d34c35b48d153ea01d040c36f2bfedcaff3977bab037c2738f1de246f849",
+      "createdAt": "2026-12-04T16:32:38.595Z",
+      "expiresAt": "2026-12-11T16:32:38.595Z",
+      "revokedAt": null
+    },
+    {
+      "id": "ses-22e9f2ba",
+      "userId": "usr-lec-1",
+      "tokenHash": "770a13aa8a5ed89bdcfd07d3ab2a0434d07afd740a23619cdeddabfea84f6bba",
+      "createdAt": "2026-12-04T16:59:13.264Z",
+      "expiresAt": "2026-12-11T16:59:13.264Z",
+      "revokedAt": null
+    },
+    {
+      "id": "ses-940f5e86",
+      "userId": "usr-lec-1",
+      "tokenHash": "357e598a224d3bac97085e8a710d2c43877b98132f45e1136e01176456e8b6bd",
+      "createdAt": "2026-12-04T16:59:32.744Z",
+      "expiresAt": "2026-12-11T16:59:32.744Z",
+      "revokedAt": null
+    },
+    {
+      "id": "ses-53ba45be",
+      "userId": "usr-lec-1",
+      "tokenHash": "e7b205d82f22d5e14bf14c36a00454131ff68902dc7d737cae3c572663c4d01e",
+      "createdAt": "2026-12-04T16:59:53.308Z",
+      "expiresAt": "2026-12-11T16:59:53.308Z",
+      "revokedAt": null
+    },
+    {
+      "id": "ses-3a785762",
+      "userId": "usr-lec-1",
+      "tokenHash": "a2acaf14321d8171b1a73b66400f59faf1030aee7bc1ee1b91e1b083528ecee3",
+      "createdAt": "2026-12-04T17:00:35.653Z",
+      "expiresAt": "2026-12-11T17:00:35.653Z",
+      "revokedAt": null
+    },
+    {
+      "id": "ses-9bbe7831",
+      "userId": "usr-stu-1",
+      "tokenHash": "4013e46d94c7f9ee645536214265444f160869ce28c9a8ce4a9c58a838fdc345",
+      "createdAt": "2026-12-05T06:54:41.884Z",
+      "expiresAt": "2026-12-12T06:54:41.884Z",
+      "revokedAt": "2026-12-05T06:55:18.901Z"
+    },
+    {
+      "id": "ses-c437a78c",
+      "userId": "usr-lec-1",
+      "tokenHash": "e701d7fe26d7ea21e9f6b81e6a48741638c23fa5e00e0218b4da2a607be83615",
+      "createdAt": "2026-12-05T06:55:32.170Z",
+      "expiresAt": "2026-12-12T06:55:32.170Z",
+      "revokedAt": null
+    },
+    {
+      "id": "ses-e28c5c3e",
+      "userId": "usr-stu-1",
+      "tokenHash": "be3ecabe0796d3d70a69f4f2328704f4f3be3f42fe50c8cd41a00192ad831f74",
+      "createdAt": "2026-12-05T06:58:15.526Z",
+      "expiresAt": "2026-12-12T06:58:15.526Z",
+      "revokedAt": null
+    }
+  ]
+}
